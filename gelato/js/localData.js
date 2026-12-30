@@ -5,7 +5,7 @@ function loadCSV(relativePath) {
         if (!response.ok) {
           throw new Error(`HTTP error! status: ${response.status}`);
         }
-        return response.blob();
+        return response.text();
       })
       .then(blob => {
         const rows = [];

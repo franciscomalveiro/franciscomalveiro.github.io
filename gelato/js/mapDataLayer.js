@@ -82,10 +82,10 @@ async function fileExists(url) {
 
 
 function createMarker(datum, index, colour = '#007cba') {
-    const { latitude, longitude, address, date, order, house_number } = datum;
+    const { latitude, longitude, address, date, order, house_number, figure } = datum;
 
     const uniqueId = `${date}_${order}`;
-    const imagePath = `../fig/processed/${uniqueId}.jpg`;
+    const imagePath = figure ? `../fig/${figure}` : null;
     
     if (isNaN(latitude) || isNaN(longitude)) {
         return null;
@@ -107,15 +107,15 @@ function createMarker(datum, index, colour = '#007cba') {
 
     marker.on('popupopen', async function() {
         const container = document.getElementById(`img-container-${uniqueId}`);
-        if (container) {
-            const exists = await fileExists(imagePath);
-            if (exists) {
-                const imgElement = document.createElement('img');
-                imgElement.src = imagePath;
-                imgElement.alt = 'Location Photo';
-                imgElement.style.cssText = 'width: 100%; max-width: 200px; height: auto; margin-top: 5px; border-radius: 4px;';
-                container.appendChild(imgElement);
-            }
+        if (!container) return;
+        if (!imagePath) { container.remove(); return; }
+        const exists = await fileExists(imagePath);
+        if (exists) {
+            container.innerHTML = `<div style="width:120px;height:160px;margin:5px auto 0 auto;display:flex;align-items:center;justify-content:center;background:#f5f5f5;border-radius:4px;overflow:hidden;">
+                <img src="${imagePath}" alt="Location Photo" style="width:100%;height:100%;object-fit:cover;">
+            </div>`;
+        } else {
+            container.remove();
         }
     });
 
