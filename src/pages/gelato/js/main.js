@@ -26,7 +26,7 @@ async function main() {
         {    coords: { lat: 28, lng: 29 }, amenity: 'cafe', timestamp: new Date('2026-04-27'), name: undefined, address: 'c', schedule: null }      
     ];
     
-    const queryOSM = true;
+    const queryOSM = false;
     const useLocal = true;
     
     const useMockPolygon = false;
@@ -36,14 +36,15 @@ async function main() {
     
     const localData = useLocal ? await loadLocalData(loadfile) : data;
     const osmData = queryOSM ? await loadOverpassData(polygon) : null;
-    
-      
+          
     const { map, queriedLayer, dataLayer } = await createMap(polygon, localData, osmData);       
 
     const tableElement = createTable(header, osmData);
-    document.querySelector('#table-container table').replaceWith(tableElement);
+    const tableContainer = document.querySelector('#table-container');
 
-    setupRadioHandler(map, queriedLayer, dataLayer, document.querySelector('#table-container'));
+    document.querySelector('table').replaceWith(tableElement);
+
+    setupRadioHandler(map, queriedLayer, dataLayer, tableContainer);
 }
 
 

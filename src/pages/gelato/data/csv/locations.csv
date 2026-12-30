@@ -1,104 +1,149 @@
-date,address_original,address_corrected,lat,lng,filepath
-,"Corso Corsica, 24, 10134 Torino TO",,45.0464802,7.6458849,
-,"Via Cesare Battisti, 7 F, 10123 Torino TO",,45.0519492,7.6465560,
-,"Corso Guglielmo Marconi, 23/A, 10125 Torino TO",,45.1101027,7.6607983,
-,"Via Andrea Mensa, 37, 10078 Venaria Reale TO",,45.0174926,7.6299507,
-,"Piazza Bengasi, 17/a, 10024 Moncalieri TO",,45.0747632,7.5700419,
-,"Via Po, 35/B, 10124 Torino TO",,45.0725840,7.7118511,
-,"P.za Carlo Emanuele II, 21, 10123 Torino TO",,45.0653688,7.6771195,
-,"Via Tripoli, 26, 10136 Torino TO",,45.0670299,7.6922169,
-,"Via Genova, 101/E, 10126 Torino TO",,45.0715235,7.5430362,
-,"Corso Traiano, 93, 10135 Torino TO",,45.0997617,7.6443443,
-,"C.so Inghilterra, 31/A, 10138 Torino TO",,45.0708308,7.6816596,
-,"Via Luigi Salvatore Cherubini, 53, 10154 Torino TO",,45.0749245,7.7256526,
-,"Corso Regio Parco, 28 A, 10153 Torino TO",,45.0932260,7.6780089,
-,"Via Giambattista Bodoni, 1G, 10123 Torino TO",,45.0765795,7.6709931,
-,"Via Bernardino Luini, 100, 10149 Torino TO",,45.0954999,7.6788769,
-,"Corso Sebastopoli, 214, 10136 Torino TO",,45.0777638,7.5723897,
-,"Via Madama Cristina, 121, 10126 Torino TO",,45.0408247,7.6291100,
-,"P.za Santa Rita da Cascia, 6/a, 10136 Torino TO",,45.1019550,7.6758413,
-,"Via Tripoli, 33, 10136 Torino TO",,45.0644100,7.6208305,
-,"Via Lanzo, 187, 10148 Torino TO",,45.1009747,7.6991488,
-,"Corso Unione Sovietica, 527, 10135 Torino TO",,45.0679479,7.6365024,
-,"Via Giuseppe Verdi, 3, 10093 Collegno TO",,45.0903519,7.6923148,
-,"Corso Belgio, 48, 10153 Torino TO",,45.0778932,7.5744229,
-,"Corso Giacomo Matteotti, 5, 10121 Torino TO",,45.0579703,7.6838741,
-,"Via Po, 43, 10124 Torino TO",,45.0379672,7.6395700,
-,"C.so Francia, 125, 10098 Rivoli TO",,,,
-,"Corso Lucio Quinzio Cincinnato, 164/B, 10151 Torino TO",,45.0407642,7.6703824,
-,"Via S. Tommaso, 12/E, 10122 Torino TO",,45.0643202,7.6494350,
-,"Corso Belgio, 176, 10153 Torino TO",,45.0587367,7.6583282,
-,"Via Chiesa della Salute, 12, 10147 Torino TO",,45.0370187,7.6525266,
-,"Piazza Statuto, 14, 10122 Torino TO",,45.0802254,7.6596664,
-,"Via Chiesa della Salute, 21, 10147 Torino TO",,45.0728357,7.5799307,
-,"Piazza della Repubblica, 39/b, 10093 Collegno TO",,44.9945109,7.6463261,
-,"Via Guido Reni, 205, 10137 Torino TO",,45.0806818,7.6478522,
-,"Via Michele Coppino, 116, 10147 Torino TO",,45.0753758,7.6449374,
-,"Via Monginevro, 249, 10142 Torino TO",,45.0728366,7.5995136,
-,"P.za Derna, 207, 10155 Torino TO",,45.0002028,7.6533747,
-,"Via Candido Viberti, 11/B, 10141 Torino TO",,45.0716437,7.6110304,
-,"C.so Giulio Cesare, 97A, 10155 Torino TO",,45.0232560,7.6636188,
-,"Viale XXIV Maggio, 5, 10093 Collegno TO",,45.0581743,7.6551218,
-,"Via Claudio Luigi Berthollet, 30, 10125 Torino TO",,45.0528292,7.6548128,
-,"Via Buenos Aires, 78/i, 10137 Torino TO",,45.0216841,7.6632885,
-,"Piazza Gaspare Barile, 6, 10042 Nichelino TO",,45.0652734,7.6936473,
-,"Via Nizza, 142, 10126 Torino TO",,45.0708970,7.6966834,
-,"P.za Sabotino, 1, 10139 Torino TO",,45.0645571,7.6432735,
-,"Via Cristoforo Colombo, 59a, 10129 Torino TO",,45.0847289,7.6305868,
-,"Via Arnaldo da Brescia, 23b, 10134 Torino TO",,45.0755670,7.6637968,
-,"Via Luigi Cibrario, 50, 10144 Torino TO",,45.0428697,7.6721030,
-,"C.so Francia, 100, 10093 Collegno TO",,45.0667263,7.6811504,
-,"Via Torino, 149, 10042 Nichelino TO",,45.0721558,7.7093313,
-,"Via Nicola Fabrizi, 53, 10143 Torino TO",,45.0694008,7.6952787,
-,"C.so Francia, 151, 10138 Torino TO",,45.0782881,7.6835940,
-,"Corso Montello, 25A, 10093 Collegno TO",,45.0741769,7.6348973,
-,"Via Torino, 93, 10042 Nichelino TO",,45.0611055,7.6454974,
-,"Via Anastasio Germonio, 28/b, 10142 Torino TO",,45.1523031,7.6599665,
-,"Via Nizza, 340, 10127 Torino TO",,45.0848634,7.6597543,
-,"Corso Lione, 40/a, 10141 Torino TO",,45.0624079,7.6853044,
-,"Largo Orbassano, 62/B, 10129 Torino TO",,45.0693633,7.6950666,
-,"Via Nizza, 361/D, 10127 Torino TO",,45.0452978,7.6721355,
-,"P.za Vittorio Veneto, 8, 10124 Torino TO",,45.0667122,7.6515195,
-,"Via Santa Giulia, 32/F, 10124 Torino TO",,45.0762858,7.6427905,
-,"Via Monginevro, 74/b, 10141 Torino TO",,45.0703009,7.6437075,
-,"Corso Bernardino Telesio, 92/B, 10146 Torino TO",,45.0730662,7.6623188,
-,"Via Principi d'Acaja, 16, 10138 Torino TO",,45.0672905,7.6912545,
-,"Corso Bramante, 65g, 10126 Torino TO",,45.0613244,7.6751290,
-,"Piazza C.L.N., 248, 10121 Torino TO",,45.0668582,7.6704477,
-,"Corso Belgio, 34, 10153 Torino TO",,45.0739237,7.6816868,
-,"Corso S. Maurizio, 49/A, 10124 Torino TO",,,,
-,"Via Goffredo Mameli, 6, 10152 Torino TO",,45.0712614,7.6944701,
-,"Corso Monte Cucco, 14, 10100 Torino TO",,45.0684164,7.6895141,
-,"P.za Generale Carlo di Robilant, 1, 10141 Torino TO",,45.0730983,7.6818395,
-,"Via Antonio Gramsci, 3, 10121 Torino TO",,45.0701220,7.6856669,
-,"Corso Regina Margherita, 264/B, 10144 Torino TO",,45.0733906,7.6787260,
-,"Via Giuseppe Mazzini, 22, 10123 Torino TO",,45.0696410,7.6819502,
-,"Via Sant'Ottavio, 10124 Torino TO",,45.0765709,7.6811316,
-,"Via Nizza, 92, 10126 Torino TO",,45.0720593,7.6843407,
-,"Via Vigone, 31, 10138 Torino TO",,45.0688613,7.6888747,
-,"Via Domodossola, 1/e, 10145 Torino TO",,45.0684190,7.6895223,
-,"Via Fréjus, 93/E, 10139 Torino TO",,45.0687179,7.6822049,
-,"Via Principi d'Acaja, 47, 10138 Torino TO",,45.0431947,7.6406464,
-,"Via Po, 28, 10123 Torino TO",,45.1334650,7.6314896,
-,"Corso Stati Uniti, 6/c, 10128 Torino TO",,45.0712755,7.6844250,
-,"Via S. Quintino, 31, 10121 Torino TO",,45.0606459,7.3835344,
-,"Via Milano, 7, 10122 Torino TO",,45.0870108,7.6682037,
-,"Via Nicola Fabrizi, 37, C, 10143 Torino TO",,45.0313476,7.6654614,
-,"Via Montebello, 10124 Torino TO",,45.0770685,7.6834372,
-,"Via Po, 18b, 10123 Torino TO",,,,
-,"Piazza Palazzo di Città, 7c, 10122 Torino TO",,,,
-,"P.za Castello, 54, 10122 Torino TO",,,,
-,"Via Giuseppe Garibaldi, 31, 10122 Torino TO",,,,
-,"V. Antonio Bertola, 5, 10121 Torino TO",,,,
-,"Piazza Emanuele Filiberto, 8/E, 10122 Torino TO",,,,
-,"Via Palazzo di Città, 7B, 10122 Torino TO",,,,
-,"Via Po, 14, 10123 Torino TO",,,,
-,"Via Po, 18, 10123 Torino TO",,,,
-,"Via Santa Teresa, 6/B, 10121 Torino TO",,,,
-,"C.so Orbassano, 203, 10137 Torino TO",,,,
-,"Via Andrea Mensa, 27 d, 10078 Venaria Reale TO",,,,
-,"P.za Castello, 153, 10122 Torino TO",,,,
-,"Via Monginevro, 23, A, 10138 Torino TO",,,,
-,"Via Treviso, 24, 10144 Torino TO",,,,
-,"Via Nizza, 262, 10126 Torino TO",,,,
-,"Piazza della Repubblica, 25, 10152 Torino TO",,,,
+date,address,latitude,longitude,house_number,order
+20260705,"Via Vigone, 31, 10138 Torino TO",45.0667122,7.6515195,31,1
+20260704,"Via Nicola Fabrizi, 37, C, 10143 Torino TO",,,,1
+20260627,"Via Stradella, 232, 10147 Torino TO",45.10392,7.6651554,232,1
+20260615,"Via Muriaglio, 1, 10141 Torino TO",45.0629886,7.6501743,1,1
+20260614,"Via della Rocca, 2M, 10123 Torino TO",45.0644334,7.6939775,2m,1
+20260607,"Via Venarìa, 9/c, 10100 Torino TO",45.1062299,7.6625955,9c,1
+20260606,"Via Santa Chiara, 26F, 10122 Torino TO",45.0758061,7.6796838,26f,1
+20260602,"Via Cuneo, 14/C, 10042 Nichelino TO",45.0049012,7.6586419,,1
+20260530,"Strada Comunale di Mongreno, 18, 10132 Torino TO",45.0795642,7.7341104,18,1
+20260524,"Corso Regio Parco, 28 A, 10153 Torino TO",45.0767716,7.6946361,28a,1
+20260523,"Corso Belgio, 176, 10153 Torino TO",45.0749245,7.7256526,176,1
+20260518,"Via Sant'Ottavio, 10124 Torino TO",45.0711592,7.6973999,,1
+20260517,"Via Piobesi, 3/C, 10135 Torino TO",45.0222496,7.6427245,3c,1
+20260516,"Via Catania, 11, 10153 Torino TO",45.0753725,7.6951649,11,1
+20260514,"P.za Carlo Emanuele II, 21, 10123 Torino TO",45.0668444,7.6884301,21,1
+20260510,"Via S. Quintino, 31, 10121 Torino TO",45.0668854,7.6705767,31,1
+20260509,"Via S. Tommaso, 12/E, 10122 Torino TO",45.0708308,7.6816596,12e,1
+20260508,"P.za Carlo Emanuele II, 21, 10123 Torino TO",45.0668444,7.6884301,21,1
+20260503,"Via Boston, 126, 10137 Torino TO",45.0436515,7.632495,126,1
+20260502,"Via Stradella, 187/d, 10147 Torino TO",45.1008877,7.6673029,187,1
+20260501,"Piazza Carignano, 8, 10123 Torino TO",45.0690264,7.6845754,8,1
+20260426,"Via S. Quintino, 31, 10121 Torino TO",45.0668854,7.6705767,31,1
+20260425,"Via Catania, 11, 10153 Torino TO",45.0753725,7.6951649,11,1
+20260419,"V. Antonio Bertola, 5, 10121 Torino TO",45.0696553,7.6818982,5,1
+20260418,"Via Luigi Cibrario, 50, 10144 Torino TO",45.0802254,7.6596664,50,1
+20260418,"C.so Francesco Ferrucci, 81/C, 10138 Torino TO",45.0676619,7.6552538,81c,2
+20260418,"Corso Giacomo Matteotti, 5, 10121 Torino TO",45.0653688,7.6771195,5,3
+20260411,"Corso Moncalieri, 242, 10133 Torino TO",45.0381203,7.6816156,242,1
+20260406,"Corso Corsica, 24, 10134 Torino TO",45.0319169,7.6520239,24,1
+20260405,"Via Cesare Battisti, 7 F, 10123 Torino TO",45.069425,7.6856942,7f,1
+20260401,"Corso Guglielmo Marconi, 23/A, 10125 Torino TO",45.0557594,7.6820141,23a,1
+20260329,"Via Andrea Mensa, 37, 10078 Venaria Reale TO",45.1349909,7.6262138,37,1
+20260328,"Piazza Bengasi, 17/a, 10024 Moncalieri TO",45.0162588,7.6614959,,1
+20260324,"Via Po, 35/B, 10124 Torino TO",45.0677863,7.6906048,35/b,1
+20260323,"P.za Carlo Emanuele II, 21, 10123 Torino TO",45.0668444,7.6884301,21,1
+20260322,"Via Tripoli, 26, 10136 Torino TO",45.0505113,7.6489708,26,1
+20260321,"Via Tripoli, 26, 10136 Torino TO",45.0505113,7.6489708,26,1
+20260315,"Via Genova, 101/E, 10126 Torino TO",45.0291719,7.6683559,101e,1
+20260308,"Corso Traiano, 93, 10135 Torino TO",45.0228689,7.6484927,93,1
+20260307,"C.so Inghilterra, 31/A, 10138 Torino TO",45.0734696,7.6658703,31a,1
+20260307,"Via Luigi Salvatore Cherubini, 53, 10154 Torino TO",45.0929052,7.7010347,53,2
+20260228,"Corso Regio Parco, 28 A, 10153 Torino TO",45.0767716,7.6946361,28a,1
+20260226,"P.za Carlo Emanuele II, 21, 10123 Torino TO",45.0668444,7.6884301,21,1
+20260224,"Via Giambattista Bodoni, 1G, 10123 Torino TO",45.0636827,7.683532,1g,1
+20260222,"Via Bernardino Luini, 100, 10149 Torino TO",45.0989981,7.6582621,100,1
+20260221,"Corso Sebastopoli, 214, 10136 Torino TO",45.0467467,7.6412174,214,1
+20260215,"Via Madama Cristina, 121, 10126 Torino TO",45.0476263,7.6759754,121,1
+20260214,"P.za Santa Rita da Cascia, 6/a, 10136 Torino TO",45.0464802,7.6458849,6a,1
+20260208,"Via Tripoli, 33, 10136 Torino TO",45.0493609,7.6485381,33,1
+20260207,"P.za Carlo Emanuele II, 21, 10123 Torino TO",45.0668444,7.6884301,21,1
+20251122,"Via Lanzo, 187, 10148 Torino TO",45.1075044,7.6621706,,1
+20251102,"Corso Unione Sovietica, 527, 10135 Torino TO",45.0174926,7.6299507,527,1
+20251101,"Via Giuseppe Verdi, 3, 10093 Collegno TO",45.0747632,7.5700419,,1
+20251026,"Corso Belgio, 48, 10153 Torino TO",45.072584,7.7118511,48,1
+20251025,"Corso Giacomo Matteotti, 5, 10121 Torino TO",45.0653688,7.6771195,5,1
+20251019,"Via Cesare Battisti, 7 F, 10123 Torino TO",45.069425,7.6856942,7f,1
+20251018,"Via Po, 43, 10124 Torino TO",45.0670299,7.6922169,43,1
+20251012,"C.so Francia, 125, 10098 Rivoli TO",45.0715235,7.5430362,125,1
+20251011,"Corso Lucio Quinzio Cincinnato, 164/B, 10151 Torino TO",45.0997617,7.6443443,164b,1
+20251005,"Via S. Tommaso, 12/E, 10122 Torino TO",45.0708308,7.6816596,12e,1
+20251005,"Corso Belgio, 176, 10153 Torino TO",45.0749245,7.7256526,176,2
+20251004,"Via Chiesa della Salute, 12, 10147 Torino TO",45.093226,7.6780089,12,1
+20251003,"Piazza Statuto, 14, 10122 Torino TO",45.0765795,7.6709931,14,1
+20250929,"Via Chiesa della Salute, 21, 10147 Torino TO",45.0954999,7.6788769,21d,1
+20250928,"Piazza della Repubblica, 39/b, 10093 Collegno TO",45.0777638,7.5723897,,1
+20250921,"Via Guido Reni, 205, 10137 Torino TO",45.0408247,7.62911,205,1
+20250920,"Via Michele Coppino, 116, 10147 Torino TO",45.1015887,7.6757866,116 int. 6,1
+20250608,"Via Monginevro, 249, 10142 Torino TO",45.06441,7.6208305,249,1
+20250607,"P.za Derna, 207, 10155 Torino TO",45.1010102,7.6990844,207,1
+20250602,"Via Candido Viberti, 11/B, 10141 Torino TO",45.0679479,7.6365024,11b,1
+20250601,"C.so Giulio Cesare, 97A, 10155 Torino TO",45.0903519,7.6923148,97a,1
+20250531,"Viale XXIV Maggio, 5, 10093 Collegno TO",45.0778932,7.5744229,,1
+20250528,"Via Claudio Luigi Berthollet, 30, 10125 Torino TO",45.0579703,7.6838741,30,1
+20250525,"Via Buenos Aires, 78/i, 10137 Torino TO",45.0379672,7.63957,78i,1
+20250524,"Piazza Gaspare Barile, 6, 10042 Nichelino TO",,,,1
+20250518,"Corso Sebastopoli, 214, 10136 Torino TO",45.0467467,7.6412174,214,1
+20250515,"Via Nizza, 142, 10126 Torino TO",45.0407642,7.6703824,142,1
+20250511,"P.za Sabotino, 1, 10139 Torino TO",45.0643202,7.649435,1,1
+20250509,"Via Madama Cristina, 121, 10126 Torino TO",45.0476263,7.6759754,121,1
+20250504,"Via Cristoforo Colombo, 59a, 10129 Torino TO",45.0587367,7.6583282,59a,1
+20250503,"Via Arnaldo da Brescia, 23b, 10134 Torino TO",45.0370187,7.6525266,23/b,1
+20250501,"Via Luigi Cibrario, 50, 10144 Torino TO",45.0802254,7.6596664,50,1
+20250427,"C.so Francia, 100, 10093 Collegno TO",45.0723158,7.5696594,,1
+20250426,"Via Torino, 149, 10042 Nichelino TO",44.9823561,7.6316629,,1
+20250425,"Via Nicola Fabrizi, 53, 10143 Torino TO",45.0806818,7.6478522,53,1
+20250421,"C.so Francia, 151, 10138 Torino TO",45.0753758,7.6449374,151,1
+20250420,"Corso Montello, 25A, 10093 Collegno TO",45.0728366,7.5995136,,1
+20250419,"Via Torino, 93, 10042 Nichelino TO",44.9823561,7.6316629,,1
+20250413,"Via Anastasio Germonio, 28/b, 10142 Torino TO",45.0716437,7.6110304,28b,1
+20250412,"C.so Francia, 151, 10138 Torino TO",45.0753758,7.6449374,151,1
+20250406,"Via Nizza, 340, 10127 Torino TO",45.023256,7.6636188,340,1
+20250405,"Corso Lione, 40/a, 10141 Torino TO",45.0581743,7.6551218,40a,1
+20250330,"Largo Orbassano, 62/B, 10129 Torino TO",45.0528292,7.6548128,62b,1
+20250329,"Via Nizza, 361/D, 10127 Torino TO",45.0216841,7.6632885,361d,1
+20250323,"P.za Vittorio Veneto, 8, 10124 Torino TO",45.0652734,7.6936473,8,1
+20250322,"Via Santa Giulia, 32/F, 10124 Torino TO",45.070897,7.6966834,32f,1
+20250316,"Via Monginevro, 74/b, 10141 Torino TO",45.0645571,7.6432735,74b,1
+20250315,"Corso Bernardino Telesio, 92/B, 10146 Torino TO",45.0846594,7.6304846,,1
+20250310,"Via Principi d'Acaja, 16, 10138 Torino TO",45.075567,7.6637968,16,1
+20250309,"Corso Bramante, 65g, 10126 Torino TO",45.0428697,7.672103,65g,1
+20250301,"Piazza C.L.N., 248, 10121 Torino TO",45.0671361,7.6817421,,1
+20250215,"Corso Belgio, 34, 10153 Torino TO",45.0721558,7.7093313,34,1
+20250209,"Corso S. Maurizio, 49/A, 10124 Torino TO",45.0694008,7.6952787,49a,1
+20250208,"Via Goffredo Mameli, 6, 10152 Torino TO",45.0782881,7.683594,6,1
+20241207,"Corso Monte Cucco, 14, 10100 Torino TO",45.0741769,7.6348973,14,1
+20241201,"P.za Generale Carlo di Robilant, 1, 10141 Torino TO",45.0611055,7.6454974,1,1
+20241130,"Via Antonio Gramsci, 3, 10121 Torino TO",45.1523031,7.6599665,3,1
+20241124,"Corso Regina Margherita, 264/B, 10144 Torino TO",45.0848634,7.6597543,264b,1
+20241123,"Via Santa Giulia, 32/F, 10124 Torino TO",45.070897,7.6966834,32f,1
+20241117,"Via Giuseppe Mazzini, 22, 10123 Torino TO",45.0624079,7.6853044,22,1
+20241116,"Via Sant'Ottavio, 10124 Torino TO",45.0711592,7.6973999,,1
+20241110,"Via Nizza, 92, 10126 Torino TO",45.0452978,7.6721355,92,1
+20241109,"Via Vigone, 31, 10138 Torino TO",45.0667122,7.6515195,31,1
+20241104,"Via Domodossola, 1/e, 10145 Torino TO",45.0762858,7.6427905,1e,1
+20241101,"Via Fréjus, 93/E, 10139 Torino TO",45.0703009,7.6437075,93e,1
+20241027,"Corso Guglielmo Marconi, 23/A, 10125 Torino TO",45.0557594,7.6820141,23a,1
+20241026,"Via Principi d'Acaja, 47, 10138 Torino TO",45.0730662,7.6623188,47,1
+20241012,"Via Po, 28, 10123 Torino TO",45.0672905,7.6912545,28,1
+20241006,"Corso Stati Uniti, 6/c, 10128 Torino TO",45.0613244,7.675129,6c,1
+20240922,"Via S. Quintino, 31, 10121 Torino TO",45.0668854,7.6705767,31,1
+20240921,"Via Milano, 7, 10122 Torino TO",45.0739237,7.6816868,7,1
+20240919,"Via Nicola Fabrizi, 37, C, 10143 Torino TO",,,,1
+20240908,"Piazza C.L.N., 248, 10121 Torino TO",45.0671361,7.6817421,,1
+20240714,"P.za Carlo Emanuele II, 21, 10123 Torino TO",45.0668444,7.6884301,21,1
+20240713,"Via Montebello, 10124 Torino TO",45.0705599,7.6939537,,1
+20240711,"Via Nizza, 142, 10126 Torino TO",45.0407642,7.6703824,142,1
+20240707,"Via Po, 18b, 10123 Torino TO",45.0684164,7.6895141,18b,1
+20240706,"Piazza Palazzo di Città, 7c, 10122 Torino TO",45.0730983,7.6818395,7c,1
+20240630,"P.za Castello, 54, 10122 Torino TO",45.070122,7.6856669,54,1
+20240629,"Via Giuseppe Garibaldi, 31, 10122 Torino TO",45.0733906,7.678726,31,1
+20240624,"Via Sant'Ottavio, 10124 Torino TO",45.0711592,7.6973999,,1
+20240622,"V. Antonio Bertola, 5, 10121 Torino TO",45.0696553,7.6818982,5,1
+20240616,"Via Cesare Battisti, 7 F, 10123 Torino TO",45.069425,7.6856942,7f,1
+20240613,"Piazza Emanuele Filiberto, 8/E, 10122 Torino TO",45.0765709,7.6811316,8e,1
+20240607,"Via Palazzo di Città, 7B, 10122 Torino TO",45.0720345,7.6843549,7b,1
+20240602,"Via Po, 14, 10123 Torino TO",45.0688613,7.6888747,14,1
+20240528,"Via Po, 18, 10123 Torino TO",45.068419,7.6895223,18,1
+20240523,"Via Santa Teresa, 6/B, 10121 Torino TO",45.0687179,7.6822049,6b,1
+20240521,"C.so Orbassano, 203, 10137 Torino TO",45.0431947,7.6406464,203,1
+20240519,"Piazza C.L.N., 248, 10121 Torino TO",45.0671361,7.6817421,,1
+20240512,"Via Giuseppe Mazzini, 22, 10123 Torino TO",45.0624079,7.6853044,22,1
+20240511,"Via Andrea Mensa, 27 d, 10078 Venaria Reale TO",45.1349325,7.6266141,,1
+20240505,"P.za Castello, 153, 10122 Torino TO",45.0712755,7.684425,153,1
+20240425,"Via Monginevro, 23, A, 10138 Torino TO",45.0606459,7.3835344,,1
+20240421,"Via Treviso, 24, 10144 Torino TO",45.0870108,7.6682037,24,1
+20240415,"Via Nizza, 262, 10126 Torino TO",45.0321886,7.6667826,262,1
+20240411,"Via Nizza, 142, 10126 Torino TO",45.0407642,7.6703824,142,1
+20240407,"Piazza della Repubblica, 25, 10152 Torino TO",45.0770685,7.6834372,25,1

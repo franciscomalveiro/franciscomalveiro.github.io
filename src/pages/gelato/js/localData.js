@@ -1,38 +1,62 @@
-function loadCSV(file) {
+function loadCSV(relativePath) {
   return new Promise((resolve, reject) => {
-    const rows = [];
-
-    Papa.parse(file, {
-      download: true,
-      header: true,
-      step: function(row) {
-        rows.push(row.data);
-      },
-      complete: function() {
-        console.log('Finished parsing CSV.');
-        resolve(rows);
-      },
-      error: function(error) {
-        console.error('Error:', error);
+    fetch(relativePath)
+      .then(response => {
+        if (!response.ok) {
+          throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        return response.blob();
+      })
+      .then(blob => {
+        const rows = [];
+        Papa.parse(blob, {
+          header: true,
+          skipEmptyLines: true,
+          step: function(row) {
+            if (row.data && Object.keys(row.data).length > 0) {
+              rows.push(row.data);
+            }
+          },
+          complete: function() {
+            const totalLines = rows.length;
+            console.log(`File confirmed: ${relativePath}`);
+            console.log(`Total lines detected in input file: ${totalLines}`);
+            console.log(`Finished parsing CSV.`);
+            resolve(rows);
+          },
+          error: function(error) {
+            console.error('Error:', error);
+            reject(error);
+          }
+        });
+      })
+      .catch(error => {
+        console.error('Fetch error:', error);
         reject(error);
-      }
-    });
+      });
   });
 }
 
-
 function filterLocalData(data) {
   return data.filter(row => {
-    const hasLat = row.lat != null && row.lat !== '';
-    const hasLng = row.lng != null && row.lng !== '';
+    const hasLat = row.latitude != null && row.latitude !== '';
+    const hasLng = row.longitude != null && row.longitude !== '';
     return hasLat && hasLng;
   });
 }
 
-
-
-export async function loadLocalData(loadfile) {
-  const data = await loadCSV(loadfile);
-  const filtered = filterLocalData(data);
-  return filtered;
+export async function loadLocalData() {
+  const filePath = '../data/csv/locations.csv';
+  
+  console.log(`Attempting to load: ${filePath}`);
+  
+  try {
+    const data = await loadCSV(filePath);
+    const filtered = filterLocalData(data);
+    console.log(`There are ${filtered.length} valid points`);
+    return filtered;
+  } catch (err) {
+    console.error("Failed to load CSV:", err.message);
+    return [];
+  }
 }

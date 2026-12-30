@@ -18,10 +18,9 @@ export async function createMap(aoi, localData, osmData) {
     }).addTo(map);
     
    const queriedLayer = await createQueriedLayer(aoi, osmData);    
-//    queriedLayer.addTo(map); 
 
     const dataLayer = await createDataLayer(localData);
-//    dataLayer.addTo(map);
     
+    console.log(`Total markers in layer: ${dataLayer.getLayers().length}`);       
     return { map, queriedLayer, dataLayer };
 }

@@ -1,0 +1,11 @@
+.button {
+    display: block;
+}
+
+.button-return {
+    margin: 0 auto;
+}
+
+.button-contribute {
+    display: inline-block;
+}

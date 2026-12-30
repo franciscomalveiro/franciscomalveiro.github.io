@@ -1,26 +1,31 @@
 export function setupRadioHandler(map, queriedLayer, dataLayer, tableContainer) {
-  const defaultRadio = document.querySelector('input[name="layer"]:checked');
+  const radios = document.querySelectorAll('input[name="layer"]');
+  
+  const switchLayer = (value) => {
+    if (map.hasLayer(queriedLayer)) {
+      map.removeLayer(queriedLayer);
+    }
+    if (map.hasLayer(dataLayer)) {
+      map.removeLayer(dataLayer);
+    }
 
-  if (defaultRadio.value === 'queried') {
-    queriedLayer.addTo(map);
-    tableContainer.style.display = '';
-  } else {
-    dataLayer.addTo(map);
-    tableContainer.style.display = 'none';
+    if (value === 'queried') {
+      queriedLayer.addTo(map);
+      tableContainer.style.display = '';
+    } else if (value === 'surveyed') {
+      dataLayer.addTo(map);
+      tableContainer.style.display = 'none';
+    }
+  };
+
+  const defaultRadio = document.querySelector('input[name="layer"]:checked');
+  if (defaultRadio) {
+    switchLayer(defaultRadio.value);
   }
 
-  document.querySelectorAll('input[name="layer"]').forEach(radio => {
-    radio.addEventListener('change', () => {
-      if (map.hasLayer(queriedLayer)) map.removeLayer(queriedLayer);
-      if (map.hasLayer(dataLayer)) map.removeLayer(dataLayer);
-
-      if (radio.value === 'queried') {
-        queriedLayer.addTo(map);
-        tableContainer.style.display = '';
-      } else {
-        dataLayer.addTo(map);
-        tableContainer.style.display = 'none';
-      }
+  radios.forEach(radio => {
+    radio.addEventListener('change', (e) => {
+      switchLayer(e.target.value);
     });
   });
 }   
