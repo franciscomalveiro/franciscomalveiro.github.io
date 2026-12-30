@@ -37,7 +37,7 @@ function addMarkers(poiFile) {
 function main() {
   const lat = 45.0612027;
   const lon = 7.6778001;
-  const poiFile = "./data/csv/locations.csv";
+  const poiFile = "../data/csv/locations.csv";
 
   const zoom = 13;
   const maxZoom = 19;

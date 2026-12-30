@@ -1,0 +1,9 @@
+name: githubio
+channels:
+  - defaults
+dependencies:
+  - geopandas
+  - texlive-core
+  - tectonic
+  - conda-forge::act
+prefix: /home/researcher01/.conda/envs/githubio

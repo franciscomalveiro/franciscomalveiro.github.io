@@ -27,17 +27,20 @@ function fetchOverpassData(polyString) {
     const overpassUrl = 'https://overpass-api.de/api/interpreter';
     const query = overpassQuery(polyString);
     
+    console.log("[overpass] sending request, query length:", query.length);
     return fetch(overpassUrl, {
         method: 'POST',
         body: query
     })
     .then(response => {
+        console.log("[overpass] response received, status:", response.status);
         if (!response.ok) {
             throw new Error(`HTTP ${response.status}: ${response.statusText}`);
         }
         return response;
     })
     .catch(error => {
+    console.log("[overpass] FAILED at line 41");
         console.error('Error fetching POIs:', error);
         throw error;
     });
@@ -99,6 +102,7 @@ export async function loadOverpassData(polygon) {
 
     const response = await fetchOverpassData(polyString);
     const data = await response.json();
+    console.log("[overpass] data parsed, features:", data.elements ? data.elements.length : "N/A");
         
     const filtered = filterOverpassData(data);
     

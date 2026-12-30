@@ -1,0 +1,7 @@
+*.parquet
+.ipynb_checkpoints
+*.osm.pbf
+*.ods
+*.geojson
+_src/
+gelato/fig/
