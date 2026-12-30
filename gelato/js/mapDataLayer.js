@@ -1,3 +1,4 @@
+import { gelatoIcon } from "./gelatoIcon.js";
 function processRow(row) {
     const lat = row.data.latitude;
     const lon = row.data.longitude;
@@ -90,13 +91,7 @@ function createMarker(datum, index, colour = '#007cba') {
         return null;
     }
 
-    const icon = L.divIcon({
-        className: 'custom-marker-icon',
-        iconSize: [25, 41],
-        iconAnchor: [12, 41],
-        popupAnchor: [1, -34],
-        html: `<div style="background: ${colour}; width: 100%; height: 100%; border-radius: 50%;"></div>`
-    });
+    const icon = gelatoIcon(colour);
   
     const popupContent = `
         <div style="min-width: 150px;">
