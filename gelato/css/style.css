@@ -1,3 +1,4 @@
+@import url("table.css");
 html, body {
   height: 100%;
   margin: 0;
@@ -91,3 +92,4 @@ html, body {
 
 /* Map container */
 
+body { margin-left: .5rem; }

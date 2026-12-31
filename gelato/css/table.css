@@ -8,3 +8,5 @@ th, td {
   padding: 8px;
   border: 1px solid #333;
 }
+tr.group-break { border-top: 3px solid #333; }
+th { background: #f0f0f0; }

@@ -3,5 +3,6 @@
 *.osm.pbf
 *.ods
 *.geojson
+!gelato/data/geojson/*.geojson
 _src/
 gelato/fig/
