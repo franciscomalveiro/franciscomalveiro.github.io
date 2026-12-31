@@ -2,23 +2,19 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
-    <link rel="stylesheet" href="../../css/map.css">
-    <link rel="stylesheet" href="../../css/table.css">
-    <link rel="stylesheet" href="../../css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Gelato Map: Paris</title>
-
-    <link
-        rel="stylesheet"
+    <link rel="stylesheet" href="../../css/map.css">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/table.css">
+    <link rel="stylesheet"
         href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
         crossorigin="" />
-
     <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
     <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
-
     <script src="https://unpkg.com/papaparse@5"></script>
 </head>
-    
 <body>
     <h1>Gelato Map: Paris</h1>
     <div style="display: flex; justify-content: center; gap: 10px;">
@@ -34,21 +30,15 @@
         <label><input type="radio" name="layer" value="surveyed"> Visited Locations </label>
     </div>
     <div style="text-align: center; margin: 0.5rem 0;">
-        <button id="table-toggle">Show table</button>
+        <button id="table-toggle" style="">Show table</button>
+        <button id="random-btn" style="display: none; margin-left: 0.5rem;">Random</button>
+        <a href="#" id="reset-link" style="display: none; margin-left: 0.5rem;">Reset</a>
     </div>
-    <div id="table-container" style="display: none;">
-        <table></table>
-    </div>
-
-    
-    
+    <div id="table-container" style="display: none;"></div>
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="https://unpkg.com/leaflet.markercluster@1.4.1/dist/leaflet.markercluster.js"></script>
-    
-    <script src="https://d3js.org/d3.v7.min.js"></script>   
+    <script src="https://d3js.org/d3.v7.min.js"></script>
 
     <script type="module" src="../../js/main.js"></script>
-    
 </body>
-
 </html>

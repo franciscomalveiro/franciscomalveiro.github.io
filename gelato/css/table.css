@@ -10,3 +10,5 @@ th, td {
 }
 tr.group-break { border-top: 3px solid #333; }
 th { background: #f0f0f0; }
+tr.dimmed td { color: #aaa; }
+tr.selected td { font-weight: bold; }

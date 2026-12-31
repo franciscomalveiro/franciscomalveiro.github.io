@@ -5,6 +5,7 @@ import { loadOverpassData } from './overpassData.js';
 import { getAOI } from './aoi.js';
 import { createTable, OSM_HEADER } from './table.js';
 import { setupTableToggle } from './tableToggle.js';
+import { setupRandomPick } from './randomPick.js';
 
 const CACHE_KEY = 'nominatim-cache';
 
@@ -112,8 +113,26 @@ export async function runSearchMode() {
             const table = createTable(OSM_HEADER, osmData);
             tc.appendChild(table);
             setupTableToggle(tc);
+            if (result2.queriedLayer && result2.queriedLayer.markerList) {
+                setupRandomPick({
+                    markers: result2.queriedLayer.markerList,
+                    colours: result2.queriedLayer.colourList,
+                    tbody: tc.querySelector('tbody'),
+                    cluster: result2.queriedLayer.markerClusterGroup,
+                    map: result2.map
+                });
+            }
 
             setupTableToggle(tc);
+            if (result2.queriedLayer && result2.queriedLayer.markerList) {
+                setupRandomPick({
+                    markers: result2.queriedLayer.markerList,
+                    colours: result2.queriedLayer.colourList,
+                    tbody: tc.querySelector('tbody'),
+                    cluster: result2.queriedLayer.markerClusterGroup,
+                    map: result2.map
+                });
+            }
         } catch (err) {
             console.error('[search]', err);
             document.getElementById('table-toggle').style.display = 'none';

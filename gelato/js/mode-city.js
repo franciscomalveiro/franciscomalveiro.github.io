@@ -7,6 +7,7 @@ import { loadOverpassData } from './overpassData.js';
 import { getAOI } from './aoi.js';
 import { setupRadioHandler } from './radioHandler.js';
 import { setupTableToggle } from './tableToggle.js';
+import { setupRandomPick } from './randomPick.js';
 
 export async function runCityMode(city) {
     const aoi = await getAOI(city, `/gelato/data/${city}.json`);
@@ -22,5 +23,14 @@ export async function runCityMode(city) {
     tc.style.display = 'none';
     tc.appendChild(table);
     setupTableToggle(tc);
+    if (queriedLayer.markerList) {
+        setupRandomPick({
+            markers: queriedLayer.markerList,
+            colours: queriedLayer.colourList,
+            tbody: tc.querySelector('tbody'),
+            cluster: queriedLayer.markerClusterGroup,
+            map
+        });
+    }
     setupRadioHandler(map, queriedLayer, dataLayer, table);
 }   

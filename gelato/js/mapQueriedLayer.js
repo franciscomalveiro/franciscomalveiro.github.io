@@ -99,7 +99,7 @@ function createColouredMarker(index, lat, lng, timestamp, colourScale) {
 }
 
 
-function processPoi(index, poi, markers, colourScale) {
+function processPoi(index, poi, markers, colourScale, markerList, colourList) {
     // const { lat, lon, tags, timestamp } = poi;
     // const schedule = tags.opening_hours;
     
@@ -114,12 +114,16 @@ function processPoi(index, poi, markers, colourScale) {
         marker.bindPopup(popup);
             
         markers.addLayer(marker);
+    markerList.push(marker);
+    colourList.push(colourScale(new Date(timestamp).getTime()));
     }
 }
 
 
 function processOverpassData(data) {
     const markers = L.markerClusterGroup();
+    const markerList = [];
+    const colourList = [];
     // const timestamps = processTimesteps(data);
     const timestamps = data.map(datum => datum.timestamp);
     
@@ -129,15 +133,13 @@ function processOverpassData(data) {
     const colourScale = getColourScale(minTimestamp.getTime(), maxTimestamp.getTime());
         
 
-    data.forEach((poi, index) => processPoi(index+1, poi, markers, colourScale));
-    return markers;
+    data.forEach((poi, index) => processPoi(index+1, poi, markers, colourScale, markerList, colourList));
+    return { clusterGroup: markers, markerList, colourList };
 }
 
 
 
 export async function createQueriedLayer(aoi, data) {
-    const lat = 45.0705;
-    const lng = 7.6868;
     
     // const useMockPolygon = false;
     
@@ -148,13 +150,19 @@ export async function createQueriedLayer(aoi, data) {
     // const data = await response.json();
     
     const layer = L.layerGroup();
-    
+    let markerList = [];
+    let colourList = [];
+    let markerClusterGroup = null;
+
     if (data !== null)  {
-        const markers = processOverpassData(data);
-        markers.addTo(layer); 
+        const { clusterGroup, markerList: ml, colourList: cl } = processOverpassData(data);
+        markerClusterGroup = clusterGroup;
+        markerList = ml;
+        colourList = cl;
+        clusterGroup.addTo(layer);
     }
-    
+
     aoi.addTo(layer);
 
-    return layer;
+    return { clusterGroup: layer, markerClusterGroup, markerList, colourList };
 }

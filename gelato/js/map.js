@@ -20,7 +20,11 @@ export async function createMap(polygon, localData, osmData, center, zoom) {
     let dataLayer = null;
 
     if (osmData) {
-        queriedLayer = await createQueriedLayer(polygon, osmData);
+        const ql = await createQueriedLayer(polygon, osmData);
+        queriedLayer = ql.clusterGroup;
+        queriedLayer.markerList = ql.markerList;
+        queriedLayer.colourList = ql.colourList;
+        queriedLayer.markerClusterGroup = ql.markerClusterGroup;
         queriedLayer.addTo(map);
     }
 
