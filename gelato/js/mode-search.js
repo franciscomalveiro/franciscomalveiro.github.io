@@ -51,6 +51,12 @@ export async function runSearchMode() {
     const form = document.getElementById('search-form');
     const input = document.getElementById('search-input');
 
+    const q = new URLSearchParams(window.location.search).get('q');
+    if (q) {
+        input.value = q;
+        setTimeout(() => form.requestSubmit(), 0);
+    }
+
     // Initial state: show a blank map or a message
     document.getElementById('map').innerHTML =
         '<p style="padding:2rem;text-align:center"></p>';
