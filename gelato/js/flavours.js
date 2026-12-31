@@ -1,3 +1,4 @@
+// Generic — flavour colour map, no city dependency
 export const FLAVOURS = {
     stracciatella: '#f5e6c8',
     pistachio:     '#93c47d',

@@ -1,3 +1,4 @@
+// Generic — SVG gelato cone marker icon
 export function gelatoIcon(flavourColor = '#5c3a21', visiblePct = 0.7, tiltDeg = -5) {   
     const clipBottom = ((1 - visiblePct) * 100).toFixed(1);
 
