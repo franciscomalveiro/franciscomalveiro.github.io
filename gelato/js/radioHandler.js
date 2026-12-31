@@ -1,3 +1,4 @@
+// Generic — toggles queried/surveyed layers on one map
 export function setupRadioHandler(map, queriedLayer, dataLayer, tableContainer) {
   const radios = document.querySelectorAll('input[name="layer"]');
   
@@ -11,11 +12,9 @@ export function setupRadioHandler(map, queriedLayer, dataLayer, tableContainer) 
 
     if (value === 'queried') {
       queriedLayer.addTo(map);
-      tableContainer.style.display = '';
-    } else if (value === 'surveyed') {
+          } else if (value === 'surveyed') {
       dataLayer.addTo(map);
-      tableContainer.style.display = 'none';
-    }
+          }
   };
 
   const defaultRadio = document.querySelector('input[name="layer"]:checked');

@@ -1,26 +1,35 @@
-import { createQueriedLayer } from '../js/mapQueriedLayer.js';
-import { createDataLayer } from '../js/mapDataLayer.js';
+// Generic — creates Leaflet map with queried and/or visited layers
 
-import { setupRadioHandler } from './radioHandler.js';
+import { createQueriedLayer } from './mapQueriedLayer.js';
+import { createDataLayer } from './mapDataLayer.js';
 
+L.Icon.Default.mergeOptions({
+    iconRetinaUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png',
+    iconUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',
+    shadowUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png'
+});
 
-export async function createMap(aoi, localData, osmData) {
-    const lat = 45.0705;
-    const lng = 7.6868;
-    const zoomLevel = 13;
+export async function createMap(polygon, localData, osmData, center, zoom) {
+    const map = L.map('map').setView(center, zoom);
 
-    const map = L.map('map').setView([lat, lng], zoomLevel);
     const tileProvider = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
     const attribution = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
-    
-    L.tileLayer(tileProvider, {
-        attribution: attribution
-    }).addTo(map);
-    
-   const queriedLayer = await createQueriedLayer(aoi, osmData);    
+    L.tileLayer(tileProvider, { attribution }).addTo(map);
 
-    const dataLayer = await createDataLayer(localData);
-    
-    console.log(`Total markers in layer: ${dataLayer.getLayers().length}`);       
+    let queriedLayer = null;
+    let dataLayer = null;
+
+    if (osmData) {
+        queriedLayer = await createQueriedLayer(polygon, osmData);
+        queriedLayer.addTo(map);
+    }
+
+    if (localData) {
+        dataLayer = await createDataLayer(localData);
+        if (!osmData) dataLayer.addTo(map);
+    }
+
+    requestAnimationFrame(() => map.invalidateSize());
+
     return { map, queriedLayer, dataLayer };
 }

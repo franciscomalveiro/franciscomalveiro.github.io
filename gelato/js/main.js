@@ -1,51 +1,32 @@
-import { createMap } from '../js/map.js';
-import { createTable } from '../js/table.js';
-import { loadLocalData } from '../js/localData.js';
-import { loadOverpassData } from '../js/overpassData.js';
-import { areaOfInterest } from './aoi.js';
-
-import { setupRadioHandler } from './radioHandler.js';
+// Entry point — dispatches to city or all mode
 
 
+import { runCityMode } from './mode-city.js';
+import { runAllMode } from './mode-all.js';
+import { runSearchMode } from './mode-search.js';
+import { runTripsMode } from './mode-trips.js';
 
-
-
-async function main() {
-    const header = {
-        coords: 'Coordinates',
-        amenity: 'Amenity',
-        timestamp: 'LastUpdate',
-        name: 'Name',
-        address: 'Address',
-        schedule: 'Schedule'
-    };   
-    
-    const data = [
-        {    coords: { lat: 28, lng: 29 }, amenity: 'cafe', timestamp: new Date('2026-04-27'), name: 'n1', address: 'a', schedule: null },    
-        {    coords: { lat: 28, lng: 29 }, amenity: 'cafe', timestamp: new Date('2026-04-27'), name: 'n1', address: 'b', schedule: null },     
-        {    coords: { lat: 28, lng: 29 }, amenity: 'cafe', timestamp: new Date('2026-04-27'), name: undefined, address: 'c', schedule: null }      
-    ];
-    
-    const queryOSM = true;
-    const useLocal = true;
-    
-    const useMockPolygon = false;
-    const polygon = await areaOfInterest(useMockPolygon);
-    
-    const loadfile = '../data/csv/locations.csv';
-    
-    const localData = useLocal ? await loadLocalData(loadfile) : data;
-    const osmData = queryOSM ? await loadOverpassData(polygon) : null;
-          
-    const { map, queriedLayer, dataLayer } = await createMap(polygon, localData, osmData);       
-
-    const tableElement = createTable(header, osmData);
-    const tableContainer = document.querySelector('#table-container');
-
-    document.querySelector('table').replaceWith(tableElement);
-
-    setupRadioHandler(map, queriedLayer, dataLayer, tableContainer);
+function getCityFromPath() {
+    const parts = window.location.pathname.split('/');
+    const idx = parts.indexOf('map');
+    if (idx === -1) return null;
+    const city = parts[idx + 1];
+    return (city && !city.includes('.')) ? city : null;
 }
 
+const city = getCityFromPath();
 
-document.addEventListener('DOMContentLoaded', main);   
+try {
+    if (city === 'search') {
+        await runSearchMode();
+    } else if (city === 'trips') {
+        await runTripsMode();
+    } else if (city) {
+        await runCityMode(city);
+    } else {
+        await runAllMode();
+    }
+} catch (e) {
+    console.error("[main] ERROR:", e);
+    document.body.innerHTML = `<p style="padding:2rem">Error: ${e.message}</p>`;
+}

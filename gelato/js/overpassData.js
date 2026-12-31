@@ -1,3 +1,4 @@
+// Generic — Overpass query builder, takes polygon as param
 function overpassQuery(polyString) {
     
     return `
@@ -16,7 +17,7 @@ function getOverpassPolyString(polygon) {
         throw new Error(`Invalid polygon type: expected L.Polygon, got ${polygon.type}`);
     }
 
-    const latLngs = polygon.getLatLngs()[0][0];    
+    const latLngs = polygon.getLatLngs()[0];    
     const polyCoords = latLngs.map(latlng => `${latlng.lat} ${latlng.lng}`).join(' ');
     
     return `"${polyCoords}"`;

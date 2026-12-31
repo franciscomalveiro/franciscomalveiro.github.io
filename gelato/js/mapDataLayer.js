@@ -1,3 +1,4 @@
+// Generic — processes local CSV rows into visited-location markers
 import { gelatoIcon } from "./gelatoIcon.js";
 function processRow(row) {
     const lat = row.data.latitude;

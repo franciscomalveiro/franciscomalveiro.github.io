@@ -1,3 +1,44 @@
+// Generic — table renderer for queried data
+// Determine split level: year → month → day
+function getSplitLevel(dates) {
+    const years = new Set(dates.map(d => d.getFullYear()));
+    if (years.size > 1) return 'year';
+    const months = new Set(dates.map(d => d.getFullYear() * 100 + d.getMonth()));
+    if (months.size > 1) return 'month';
+    return 'day';
+}
+
+// Parse a date string (DD/MM/YYYY or YYYY-MM-DD)
+function parseDate(str) {
+    if (!str) return null;
+    if (str instanceof Date) return isNaN(str.getTime()) ? null : str;
+    const s = str.trim();
+    // Try DD/MM/YYYY
+    let m = s.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+    if (m) return new Date(+m[3], +m[2] - 1, +m[1]);
+    // Try YYYY-MM-DD
+    m = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (m) return new Date(+m[1], +m[2] - 1, +m[3]);
+    // Fallback
+    const d = new Date(s);
+    return isNaN(d.getTime()) ? null : d;
+}
+
+function getGroupKey(d, level) {
+    if (level === 'year') return d.getFullYear();
+    if (level === 'month') return d.getFullYear() * 100 + d.getMonth();
+    return d.getFullYear() * 10000 + d.getMonth() * 100 + d.getDate();
+}
+
+export const OSM_HEADER = {
+    coords: 'Coordinates',
+    amenity: 'Amenity',
+    timestamp: 'Last Update',
+    name: 'Name',
+    address: 'Address',
+    schedule: 'Schedule'
+};
+
 export function createTable(header, tableData) {
   const table = document.createElement('table');
 
@@ -11,7 +52,7 @@ export function createTable(header, tableData) {
   // Header row
   const headerRow = thead.insertRow();
   const thIndex = document.createElement('th');
-  thIndex.textContent = 'Index';
+  thIndex.textContent = '#';
   headerRow.appendChild(thIndex);
 
   Object.keys(header).forEach(key => {
@@ -46,5 +87,24 @@ export function createTable(header, tableData) {
     });
   });
 
+    // Post-process: add group-break classes
+    const dateKey = Object.keys(header).find(k => /time|date|update/i.test(header[k]));
+    if (dateKey && tableData.length > 1) {
+        const dates = tableData.map(row => parseDate(row[dateKey])).filter(Boolean);
+        if (dates.length > 1) {
+            const level = getSplitLevel(dates);
+            const rows = tbody.querySelectorAll("tr");
+            let prevKey = null;
+            rows.forEach((tr, i) => {
+                const d = tableData[i] ? parseDate(tableData[i][dateKey]) : null;
+                if (!d) return;
+                const key = getGroupKey(d, level);
+                if (prevKey !== null && key !== prevKey) {
+                    tr.classList.add("group-break");
+                }
+                prevKey = key;
+            });
+        }
+    }
   return table;
 }

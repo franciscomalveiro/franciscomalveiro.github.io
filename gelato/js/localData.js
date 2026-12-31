@@ -1,3 +1,4 @@
+// Generic — CSV loader via PapaParse, takes relative path
 function loadCSV(relativePath) {
   return new Promise((resolve, reject) => {
     fetch(relativePath)
@@ -45,8 +46,7 @@ function filterLocalData(data) {
   });
 }
 
-export async function loadLocalData() {
-  const filePath = '../data/csv/locations.csv';
+export async function loadLocalData(filePath) {
   
   console.log(`Attempting to load: ${filePath}`);
   

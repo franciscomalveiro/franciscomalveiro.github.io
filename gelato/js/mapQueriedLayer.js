@@ -1,3 +1,5 @@
+// Generic — builds queried OSM layer from Overpass data
+import { getColourScale } from './colourScale.js';
 /*function overpassQuery(polyString) {
     
     return `
@@ -16,7 +18,7 @@ function getOverpassPolyString(polygon) {
         throw new Error(`Invalid polygon type: expected L.Polygon, got ${polygon.type}`);
     }
 
-    const latLngs = polygon.getLatLngs()[0][0];    
+    const latLngs = polygon.getLatLngs()[0];    
     const polyCoords = latLngs.map(latlng => `${latlng.lat} ${latlng.lng}`).join(' ');
     
     return `"${polyCoords}"`;
@@ -43,12 +45,6 @@ function fetchOverpassData(polyString) {
 }*/
 
 
-function getColourScale(vmin, vmax) {
-    return d3.scaleSequential()
-        .domain([vmin, vmax])
-        .interpolator(d3.interpolateRgb('red', 'green'));
-}
-
 
 function getMarkerText(name, coords, address, schedule, timestamp) {
     /*
@@ -65,6 +61,8 @@ function getMarkerText(name, coords, address, schedule, timestamp) {
 
     const latlngDisplay = `${coords.lat} ${coords.lng}`;
     
+    const nameDisplay = name ? name : '<span style="color: red;">Missing name!</span>';
+    
     const scheduleDisplay = schedule ? schedule.split(';').join('<br>') 
         : '<span style="color: red;">Missing schedule!</span>';
     
@@ -78,7 +76,7 @@ function getMarkerText(name, coords, address, schedule, timestamp) {
     const timestampDisplay = `Last update: ${formattedDate}`;
     
     return `<div>
-    ${name}<br>
+    ${nameDisplay}<br>
     ${latlngDisplay}<br><br>
     ${scheduleDisplay}<br><br>
     ${timestampDisplay}
@@ -94,7 +92,7 @@ function createColouredMarker(index, lat, lng, timestamp, colourScale) {
         iconSize: [25, 41],
         iconAnchor: [12, 41],
         popupAnchor: [1, -34],
-        html: `<div style="background: ${colour};"> ${index}</div>`
+        html: `<div style="background: ${colour};"><span>${index}</span></div>`
     });
 
   return L.marker([lat, lng], { icon });
